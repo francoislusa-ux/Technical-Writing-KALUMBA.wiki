@@ -1,0 +1,13 @@
+
+# Table of Contents
+
+1 [Translation of technical documents](#Translation-of-technical-documents)
+
+2 [Interpretation during International events](#Interpretation-during-International-events)
+
+3 [Training of trainer to facilitate usage of Machinery](#Training-of-trainer-to-facilitate-usage-of-Machinery)
+
+### Table 1
+|Opportunities|Challenges|Corrective measures|Recommandations|
+---|---|---|---
+|High|Limited|Taken on-going|Require implimentation|
