@@ -11,3 +11,7 @@
 |Opportunities|Challenges|Corrective measures|Recommandations|
 ---|---|---|---
 |High|Limited|Taken on-going|Require implimentation|
+
+### Table 2
+|Input|Output|Deliverables|Deadline|Comments|
+--- | --- | --- | ---| ---
