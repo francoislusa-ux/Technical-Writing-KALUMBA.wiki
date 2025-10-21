@@ -15,3 +15,4 @@
 ### Table 2
 |Input|Output|Deliverables|Deadline|Comments|
 --- | --- | --- | ---| ---
+|Maize seads|Maize| Meal meal|Poweder| 01 April 2026| Good haverst|
