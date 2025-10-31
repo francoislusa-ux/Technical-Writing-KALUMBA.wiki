@@ -16,4 +16,3 @@
 |Input|Output|Deliverables|Deadline|Comments|
 --- | --- | --- | ---| ---
 |Maize seads|Maize| Meal meal|Poweder| 01 April 2026| Good haverst|
-![alt](https://github.com/francoislusa-ux/Technical-Writing/blob/5c1a562bf29e53b3ea90f98bdf258d77b6b5aa34/Image-1-Manono-Lithium-Tin-Project.avif)
