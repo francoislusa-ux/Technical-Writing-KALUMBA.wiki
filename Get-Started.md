@@ -12,6 +12,8 @@ To get started with WhatsApp, first **download the app** from the **Google Play 
 
 ## Reference
 
+[![Watch the video](https://www.youtube.com/watch?v=sghayXZ_RK0&t=63s)](https://www.youtube.com/watch?v=sghayXZ_RK0&t=63s)
+
 https://faq.whatsapp.com/497209988909970/?helpref=popular_topics&cms_platform=android
 
 https://www.youtube.com/watch?v=sghayXZ_RK0&t=63s
