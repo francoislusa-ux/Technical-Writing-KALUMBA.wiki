@@ -8,6 +8,14 @@ To get started with WhatsApp, first **download the app** from the **Google Play 
 4. **Verify your number**: You will receive a 6-digit verification code via SMS. Enter this code into the app to complete registration. If you don't receive the SMS, you can request a call to get the code over the phone.
 5. **Set up your profile**: Enter your name and add a profile photo. Tap "Next" when you are finished.
 6. **Grant permissions**: Allow WhatsApp to access your contacts to see who else is using the app. You will also need to allow access to media on your device to send photos and videos.
-7. **Start chatting**: Your contacts who also use WhatsApp will appear in your contact list. Tap on a contact to start a new chat or message them. 
+7. **Start chatting**: Your contacts who also use WhatsApp will appear in your contact list. Tap on a contact to start a new chat or message them.
 
-https://www.youtube.com/watch?v=iHUBPKbRwFA
+[[<div align="left"> 
+ <a href="https://www.youtube.com/watch?watch?v=y3EdIiJeTXk"> 
+  <img src="https://img.youtube.com/vi/watch?v=y3EdIiJeTXk/0.jpg" style="width:100%;"> 
+ </a> 
+</div>](https://www.youtube.com/watch?v=y3EdIiJeTXk)
+](https://www.youtube.com/watch?v=sghayXZ_RK0&t=63s)
+
+
+
