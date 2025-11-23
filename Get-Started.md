@@ -1,6 +1,9 @@
 ## Summary
 
-To get started with WhatsApp, first **download the app** from the **Google Play Store** or **Apple App Store**. Then, **agree to the terms of service**, and **register your phone number** by **entering it and verifying the 6-digit code sent via SMS**. Finally, **set up your profile**, **grant necessary permissions**, and **start chatting with your contacts**. 
+To get started with WhatsApp, first **download the app** from the **Google Play Store** or **Apple App Store**. Then, **agree to the terms of service**, and **register your phone number** by **entering it and verifying the 6-digit code sent via SMS**. Finally, **set up your profile**, **grant necessary permissions**, and **start chatting with your contacts**.
+ 
+<img width="317" height="578" alt="image" src="https://github.com/user-attachments/assets/25b81604-7d64-4160-97de-25dd957b8a0c" />
+
 
 ## Detailed steps to get started
 
@@ -8,8 +11,6 @@ To get started with WhatsApp, first **download the app** from the **Google Play 
 
 1. **Download and open the app**: Find the WhatsApp Messenger app in your device's app store, download, and install it.
 2. **Accept to terms**: Open the app and tap "Agree and Continue" to accept the Terms of Service and Privacy Policy.
-<img width="284" height="552" alt="image" src="https://github.com/user-attachments/assets/43136892-2cd5-4424-a1f9-5a9851c4aefa" />
-
 3. **Enter your phone number**: Select your country from the dropdown menu and enter your phone number. You may be charged for the incoming verification SMS by your carrier.
 4. **Verify your Code**: You will receive a 6-digit verification code via SMS. Enter this code into the app to complete registration. If you don't receive the SMS, you can request a call to get the code over the phone.
 5. **Set up your profile**: Enter your name and add a profile photo. Tap "Next" when you are finished.
