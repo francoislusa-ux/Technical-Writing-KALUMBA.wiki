@@ -14,6 +14,10 @@ To delete a WhatsApp chat, open the chat and tap the three dots, then select "**
 -----
 <img width="1178" height="672" alt="image" src="https://github.com/user-attachments/assets/ecac7d3a-a3ec-4150-94f8-0c9a4eccc41c" />
 
+----
+
+
+
 
 For further information, you may watch the video by clicking the link below:
 
