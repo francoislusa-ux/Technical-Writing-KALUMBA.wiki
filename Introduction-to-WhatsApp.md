@@ -1,4 +1,4 @@
-# Introduction and Presentation
+# What is WhatsApp
 
 WhatsApp is a free messaging application that allows users to send text messages, make voice and video calls, share images, documents, and other media using the internet. It is available on smartphones, tablets, and web browsers.
 
