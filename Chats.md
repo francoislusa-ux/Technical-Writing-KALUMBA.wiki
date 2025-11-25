@@ -38,6 +38,7 @@ You can set disappearing messages and customize notification settings for the gr
 **Group call**: 
 You can initiate voice or video calls with all group members.
 
+## How to reply to messages
 ---
 <img width="678" height="387" alt="image" src="https://github.com/user-attachments/assets/25a9fc81-fc40-4d44-9bfb-e1e491209e1c" />
  
