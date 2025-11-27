@@ -26,3 +26,10 @@ The chats will then load onto the new device.
 
 <img width="669" height="339" alt="image" src="https://github.com/user-attachments/assets/8fb7b15f-c8d1-4280-a8cf-b297ee9322a6" />
 
+### Benefits of linked devices
+- You can use WhatsApp on your computer even if your phone is off.
+- It helps you work better with multitasking and faster typing on a large keyboard.
+- A bigger screen makes it easier to view and share photos, videos, and files.
+- With the WhatsApp app for Mac or Windows, you can make voice and video calls with up to 32 people.
+- All your messages, media, and calls are end-to-end encrypted, and each linked device stays secure on its own.
+
