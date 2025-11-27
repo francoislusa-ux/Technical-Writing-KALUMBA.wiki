@@ -22,6 +22,7 @@ To link a device on WhatsApp first **download WhatsApp** on the second device an
 
 ### Result:
  
-The chats will then load onto the new device. 
- 
+The chats will then load onto the new device.
+
+
 <img width="926" height="517" alt="image" src="https://github.com/user-attachments/assets/be933083-cc95-419f-9349-40950363700b" />
