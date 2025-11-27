@@ -5,7 +5,9 @@ This action is performed from your primary phone and immediately cuts off the di
 
 ### Summary of steps
 
-To delink a device on WhatsApp, **open WhatsApp on your primary phone**, go to **Linked Devices**, select the device you want to remove, and tap **Log out**. You can also log out directly from the linked device if you have access to it. 
+To delink a device on WhatsApp, **open WhatsApp on your primary phone**, go to **Linked Devices**, select the device you want to remove, and tap **Log out**. You can also log out directly from the linked device if you have access to it.
+ 
+<img width="460" height="489" alt="image" src="https://github.com/user-attachments/assets/e115949d-c468-4c58-94ad-99bc9d03e4bd" />
 
 ### Steps to delink a Device
 
