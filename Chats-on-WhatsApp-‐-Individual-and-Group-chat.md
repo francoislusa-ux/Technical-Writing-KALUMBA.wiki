@@ -1,6 +1,3 @@
-## Summary
-
-To start a WhatsApp chat, open the app, tap the "New Chat" icon, and select a contact. Type your message in the text field at the bottom of the chat screen and press the send button. You can also send photos, videos, or voice messages by tapping the corresponding icons next to the text field.
 
 ## Individual and Group Chat
 
@@ -26,24 +23,15 @@ WhatsApp supports both one-on-one individual chats and multi-person group chats,
 4. Tap "**Next**" or the checkmark icon.
 Optionally, enter a group name and add an icon.
 5. Tap "**Create**" or the **checkmark icon to finalize the group**.
+
 <img width="461" height="288" alt="image" src="https://github.com/user-attachments/assets/c081679c-a932-41cc-a476-9aaef75d669a" />
 
-### Key features:
-**Admin controls**: 
-Group admins can manage settings, such as who can send messages and who can add new members.
-
-**Customization**: 
-You can set disappearing messages and customize notification settings for the group.
-
-**Group call**: 
-You can initiate voice or video calls with all group members.
-
-## How to reply to messages
 ---
 <img width="678" height="387" alt="image" src="https://github.com/user-attachments/assets/25a9fc81-fc40-4d44-9bfb-e1e491209e1c" />
  
 
 ###  Key features and functionalities
+
 * **Messaging**: Send text, photos, videos, voice messages, documents, and GIFs in a one-on-one or group chat.
 
 * **Voice and video calls**: Stay connected with voice and video calls.
