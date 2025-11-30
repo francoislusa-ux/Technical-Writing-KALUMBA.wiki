@@ -1,7 +1,8 @@
 
 <img width="457" height="383" alt="image" src="https://github.com/user-attachments/assets/1ac0be6e-d9a1-4857-922d-c401032c85cc" />
 
-WhatsApp is a free, cross-platform messaging and video calling app owned by Meta that uses the internet to let users send text messages, voice messages, and media files like photos and videos. It is available on mobile phones and computers, and its use is tied to a phone number for registration. The app is known for its end-to-end encryption, which secures conversations so that only the sender and recipient can view them. 
+WhatsApp is a free, cross-platform messaging and video calling app owned by Meta that uses the internet to let users send text messages, voice messages, and media files like photos and videos. It is available on mobile phones and computers, and its use is tied to a phone number for registration. The app is known for its end-to-end encryption, which secures conversations so that only the sender and recipient can view them.
+
 
 ### Key features
 
