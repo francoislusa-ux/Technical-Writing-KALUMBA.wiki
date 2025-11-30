@@ -1,3 +1,7 @@
+
+<img width="645" height="346" alt="image" src="https://github.com/user-attachments/assets/a913a14d-9715-4bc8-8ada-cc01efa7b942" />
+
+
 ### To delete a contact
 
 1. Open your phone's native contacts app (e.g., Contacts on Android or Contacts on iPhone).
