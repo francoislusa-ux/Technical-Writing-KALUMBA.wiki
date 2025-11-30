@@ -1,3 +1,7 @@
+
+<img width="667" height="374" alt="image" src="https://github.com/user-attachments/assets/0b189bd2-3707-45dc-86e6-eb2ac01b6c20" />
+
+
 ## Details
 
 To edit a WhatsApp contact, o**pen the chat, tap the contact's name at the top, tap "Edit," make your changes, and then tap "Save". To delete a contact, go to their "Contact info" page by tapping their name, tap "Edit"** (or the three-dot menu on Android), and then select "D**elete Contact**". Adding a contact is done from your phone's native contacts app, which will sync with WhatsApp if enabled. 
