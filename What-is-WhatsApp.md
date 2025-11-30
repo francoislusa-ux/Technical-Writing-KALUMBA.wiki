@@ -46,5 +46,5 @@ WhatsApp is considered important to users compared to other apps for several key
 
 * **Simple Interface**: Its intuitive design makes it easy for people of all ages and backgrounds to use.
 
-#### These features collectively make _**WhatsApp a preferred choice for many users compared to other messaging apps**_.
+**These features collectively make WhatsApp a preferred choice for many users compared to other messaging apps**.
 <img width="757" height="350" alt="image" src="https://github.com/user-attachments/assets/87552f21-ad65-4b57-945c-c1ab0da29eb5" />
