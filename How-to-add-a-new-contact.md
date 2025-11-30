@@ -1,3 +1,7 @@
+
+<img width="426" height="392" alt="image" src="https://github.com/user-attachments/assets/92477c45-7769-4330-92cc-330616c05c59" />
+
+
 ### To add a new contact
 
 1. Save the contact's number in your phone's address book first.
