@@ -30,26 +30,6 @@ Optionally, enter a group name and add an icon.
 <img width="678" height="387" alt="image" src="https://github.com/user-attachments/assets/25a9fc81-fc40-4d44-9bfb-e1e491209e1c" />
  
 
-###  Key features and functionalities
-
-* **Messaging**: Send text, photos, videos, voice messages, documents, and GIFs in a one-on-one or group chat.
-
-* **Voice and video calls**: Stay connected with voice and video calls.
-
-* **Voice chats**: Participate in live, real-time voice conversations with multiple people in a group chat while still being able to send messages.
-
-* **Customization**: Change the look of your chats by customizing the theme, wallpaper, and colours.
-
-* **Security**: WhatsApp uses end-to-end encryption, which protects your messages from being seen by anyone, including WhatsApp itself.
-
-* "**Click to chat**": Start a chat with someone without saving their number by creating a link with their phone number.
-
-* **Chat lock**: Add an extra layer of privacy to individual chats by hiding them from your main chat list and requiring biometric authentication or a secret code to open them.
-
-* **Advanced chat privacy**: A setting that can be enabled on individual chats to prevent people from saving media, exporting the chat, or having Meta AI create content within that specific conversation.
-***
- 
-
 https://www.youtube.com/watch?v=8UMwNFRyUE4
  
 -----
