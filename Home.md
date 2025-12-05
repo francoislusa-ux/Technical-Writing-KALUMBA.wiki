@@ -9,6 +9,9 @@
    https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/To-get-Started
 
 3. [Prerequisites to start a Chat](#Prerequisites-to-start-a-Chat])
+
+    https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Prerequisites-to-Start-a-Chat
+
 4. [Privacy settings and controls text](#Privacy-settings-and-controls-text)
 5. [Use Chat Lock](#[Use-Chat-Lock)
 6. [Privacy-on-WhatsApp](#Privacy-on-WhatsApp)
