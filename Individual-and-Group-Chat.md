@@ -41,7 +41,7 @@ https://faq.whatsapp.com/3240283752856917/?helpref=uf_share
 
 https://faq.whatsapp.com/3240283752856917/?helpref=hc_fnav&cms_platform=web 
 
-For further information you may watch the video by clicking on the link below
+For more information about **chat** watch the video
 https://www.youtube.com/watch?v=UhXlXNCMQMc 
 
 
