@@ -25,6 +25,9 @@
     https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Privacy-on-WhatsApp
 
 7. [How to Link Devices](#How-to-Link-Devices)
+
+   https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/How-to-Link-Devices
+
 8. [How to Delink a Device](#How-to-Delink-a-Device)
 9. [Individual-and-Group-Chat](#Individual-and-Group-Chat)
 10. [How to Edit a Contact](#How-to-Edit-a-Contact)
