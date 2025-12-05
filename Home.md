@@ -1,6 +1,9 @@
 
 # Table of Contents
 1. [Overview of WhatsApp](#Overview-of-WhatsApp)
+
+    https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Overview-of-WhatsApp
+
 2. [To get Started](#To-get-Started)
 3. [Prerequisites to start a Chat](#Prerequisites-to-start-a-Chat])
 4. [Privacy settings and controls text](#Privacy-settings-and-controls-text)
