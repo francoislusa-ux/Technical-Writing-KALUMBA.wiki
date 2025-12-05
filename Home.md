@@ -1,7 +1,15 @@
 
 # Table of Contents
 1. [Overview of WhatsApp](#Overview-of-WhatsApp)
-2. [My topic subtitle](#my-topic-subtitle)
-3. [Overview of WhatsApp]](#Overview of WhatsApp])
-4. [My topic subtitle](#my-topic-subtitle)
-5. [(#Overview-of-WhatsApp]
+2. [To get Started](#To-get-Started)
+3. [Prerequisites to start a Chat](#Prerequisites-to-start-a-Chat])
+4. [Privacy settings and controls text](#Privacy-settings-and-controls-text)
+5. [Use Chat Lock](#[Use-Chat-Lock)
+6. [Privacy-on-WhatsApp](#Privacy-on-WhatsApp)
+7. [How to Link Devices](#How-to-Link-Devices)
+8. [How to Delink a Device](#How-to-Delink-a-Device)
+9. [Individual-and-Group-Chat](#Individual-and-Group-Chat)
+10. [How to Edit a Contact](#How-to-Edit-a-Contact)
+11. [How to Delete a Contact](#How-to-Delete-a-Contact)
+12. [How to Delete a Chat](#How-to-Delete-a-Chat)
+13. [How to Add a New Contact](#How-to-Add-a-New-Contact)
