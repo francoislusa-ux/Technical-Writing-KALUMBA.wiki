@@ -49,3 +49,5 @@
     https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/How-to-Delete-a-Chat
 
 13. [How to Add a New Contact](#How-to-Add-a-New-Contact)
+
+     https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/How-to-Add-a-New-Contact
