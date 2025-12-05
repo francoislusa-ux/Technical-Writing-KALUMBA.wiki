@@ -41,5 +41,8 @@
     https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/How-to-Edit-a-Contact
 
 11. [How to Delete a Contact](#How-to-Delete-a-Contact)
+
+    https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/How-to-Delete-a-Contact
+
 12. [How to Delete a Chat](#How-to-Delete-a-Chat)
 13. [How to Add a New Contact](#How-to-Add-a-New-Contact)
