@@ -1,5 +1,5 @@
 
-## Table of Contents
+## **Table of Contents**
 1. #### [**Overview of WhatsApp**](#Overview-of-WhatsApp)
 
     https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Overview-of-WhatsApp
