@@ -33,6 +33,9 @@
     https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/How-to-Delink-a-Device
 
 9. [Individual-and-Group-Chat](#Individual-and-Group-Chat)
+
+   https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Individual-and-Group-Chat
+
 10. [How to Edit a Contact](#How-to-Edit-a-Contact)
 11. [How to Delete a Contact](#How-to-Delete-a-Contact)
 12. [How to Delete a Chat](#How-to-Delete-a-Chat)
