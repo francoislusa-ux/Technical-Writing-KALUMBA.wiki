@@ -1,4 +1,6 @@
 
+<img width="639" height="347" alt="image" src="https://github.com/user-attachments/assets/86dd7196-2071-4796-af3e-9b51bf538503" />
+
 ### WhatsApp Privacy Summary
 
 - WhatsApp protects your personal information and communications.
