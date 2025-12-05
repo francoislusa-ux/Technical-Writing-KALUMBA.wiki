@@ -1,5 +1,5 @@
 
-# Table of Contents
+## Table of Contents
 1. [**Overview of WhatsApp**](#Overview-of-WhatsApp)
 
     https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Overview-of-WhatsApp
@@ -12,7 +12,7 @@
 
     https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Prerequisites-to-Start-a-Chat
 
-4. **[Privacy settings and controls text**](#Privacy-settings-and-controls-text)
+4. [**Privacy settings and controls text**](#Privacy-settings-and-controls-text)
 
    https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Privacy-on-WhatsApp
 
