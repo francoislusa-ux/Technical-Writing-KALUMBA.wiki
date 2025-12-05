@@ -12,7 +12,10 @@
 
     https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Prerequisites-to-Start-a-Chat
 
-4. [Privacy settings and controls text](#Privacy-settings-and-controls-text)
+4. [Privacy settings and controls text](#Privacy-settings-and-controls-text
+
+   https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Privacy-on-WhatsApp
+
 5. [Use Chat Lock](#[Use-Chat-Lock)
 6. [Privacy-on-WhatsApp](#Privacy-on-WhatsApp)
 7. [How to Link Devices](#How-to-Link-Devices)
