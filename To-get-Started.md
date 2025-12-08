@@ -17,10 +17,6 @@ To get started with WhatsApp, first **download the app** from the **Google Play 
 6. **Allow permissions**: Allow WhatsApp to access your contacts to see who else is using the app. You will also need to allow access to media on your device to send photos and videos.
 7. **Start chatting**: Your contacts who also use WhatsApp will appear in your contact list. Tap on a contact to start a new chat or message them.
 
-## Linked Devices
-
-Linked devices provide a reliable, secure way to access WhatsApp from any of your devices. You can stay connected by linking up to four devices at a time to your primary phone. You’ll still need your primary phone to register your WhatsApp account and link new devices.
-
 ## Reference
 
 https://faq.whatsapp.com/497209988909970/?helpref=uf_share
