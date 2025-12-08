@@ -2,21 +2,19 @@
 ## **Table of Contents**
 1. #### [**Overview of WhatsApp**](#Overview-of-WhatsApp)
 
-2. #### [**To get Started**](#To-get-Started)
+2. #### [**Prerequisites to start a Chat**](#Prerequisites-to-start-a-Chat])
 
-3. #### [**Prerequisites to start a Chat**](#Prerequisites-to-start-a-Chat])
+3. #### [**Privacy settings and controls text**](#Privacy-settings-and-controls-text)
 
-4. #### [**Privacy settings and controls text**](#Privacy-settings-and-controls-text)
+4. #### [**Use Chat Lock**](#[Use-Chat-Lock)
 
-5. #### [**Use Chat Lock**](#[Use-Chat-Lock)
+5. #### [**Privacy-on-WhatsApp**](#Privacy-on-WhatsApp)
 
-6. #### [**Privacy-on-WhatsApp**](#Privacy-on-WhatsApp)
+6. #### [**How to Link Devices**](#How-to-Link-Devices)
 
-7. #### [**How to Link Devices**](#How-to-Link-Devices)
+7. #### [**How to Delink a Device**](#How-to-Delink-a-Device)
 
-8. #### [**How to Delink a Device**](#How-to-Delink-a-Device)
-
-9. #### [**Individual-and-Group-Chat**](#Individual-and-Group-Chat)
+8. #### [**Individual-and-Group-Chat**](#Individual-and-Group-Chat)
 
 10. #### [**How to Edit a Contact**](#How-to-Edit-a-Contact)
 
