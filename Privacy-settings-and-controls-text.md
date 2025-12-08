@@ -52,6 +52,9 @@ _**Within the Privacy menu, you can:**_
 | Disappearing Messages     | Enable automatic deletion of messages                                                | Open chat → Tap contact/group name → Disappearing Messages → Select duration                     |
 | Two-Step Verification     | Add extra security with a PIN                                                        | Settings → Account → Two-Step Verification → Enable and set PIN                                  |
 
+### Result
+
+Your personal information, messages, and activity are shared only with the people you choose. Contacts you don’t want to interact with can be blocked, your status, profile photo, and last seen remain private according to your preferences, and sensitive messages can disappear automatically. Overall, **your account becomes more secure, confidential, and under your control**.
 
 ### Reference
 
