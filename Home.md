@@ -1,27 +1,26 @@
 
 ## **Table of Contents**
+
 1. #### [**Overview of WhatsApp**](#Overview-of-WhatsApp)
 
-2. #### [**Prerequisites to start a Chat**](#Prerequisites-to-start-a-Chat])
+2. #### [**Start a Chat**](#Start-a-Chat])
 
 3. #### [**Privacy settings and controls text**](#Privacy-settings-and-controls-text)
 
-4. #### [**Use Chat Lock**](#[Use-Chat-Lock)
+4. #### [**Privacy-on-WhatsApp**](#Privacy-on-WhatsApp)
 
-5. #### [**Privacy-on-WhatsApp**](#Privacy-on-WhatsApp)
+5. #### [**Use Chat Lock**](#[Use-Chat-Lock)
 
-6. #### [**How to Link Devices**](#How-to-Link-Devices)
+6. #### [**Linking devices**](#Linking-devices)
 
-7. #### [**How to Delink a Device**](#How-to-Delink-a-Device)
+7. #### [**New Contact**](#New-Contact)
 
-8. #### [**Individual-and-Group-Chat**](#Individual-and-Group-Chat)
+8. #### [**Edit a Contact**](#Edit-a-Contact)
 
-10. #### [**How to Edit a Contact**](#How-to-Edit-a-Contact)
+9. #### [**Delete Contact**](#Delete-Contact)
 
-11. #### [**How to Delete a Contact**](#How-to-Delete-a-Contact)
+10. #### [**How to Delete a Chat**](#How-to-Delete-a-Chat)
 
-12. #### [**How to Delete a Chat**](#How-to-Delete-a-Chat)
-
-13. #### [**How to Add a New Contact**](#How-to-Add-a-New-Contact)
+11. #### [**How to Add a New Contact**](#How-to-Add-a-New-Contact)
 
     
