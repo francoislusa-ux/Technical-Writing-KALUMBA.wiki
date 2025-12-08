@@ -30,8 +30,7 @@ Optionally, enter a group name and add an icon.
 <img width="678" height="387" alt="image" src="https://github.com/user-attachments/assets/25a9fc81-fc40-4d44-9bfb-e1e491209e1c" />
  
 
-https://www.youtube.com/watch?v=8UMwNFRyUE4
- 
+
 -----
 
  
