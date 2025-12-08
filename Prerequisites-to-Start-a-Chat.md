@@ -1,3 +1,7 @@
+
+<img width="572" height="341" alt="image" src="https://github.com/user-attachments/assets/9fb8f4c2-7cec-404a-b759-1f53ecc13144" />
+
+
 ## Prerequisites
 
 To start a chat on WhatsApp, the primary prerequisites are an internet connection, the WhatsApp app installed on a supported device, a valid, active phone number, and the contact information of the person you want to message.
