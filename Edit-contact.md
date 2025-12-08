@@ -3,7 +3,7 @@
 
 ### Summary
 
-To edit a contact on WhatsApp, you need to update the person’s details directly in your phone’s address book. Open the contact in your phone, change information such as their name or phone number, then save the changes. When you return to WhatsApp, the updated contact details will appear automatically, or you can refresh the contacts list if needed.
+Editing a contact on WhatsApp is done to update or correct their information, such as changing a name, adding a last name, or updating a phone number. This ensures that the contact appears accurately in your WhatsApp chat list, making it easier to identify and communicate with them.
 
 ### Prerequisites
 
