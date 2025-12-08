@@ -3,7 +3,7 @@
 
 ### Summary
 
-To delete a contact on WhatsApp, you must remove the person’s phone number from your phone’s address book. Once the contact is deleted from your device, open WhatsApp and refresh your contacts or restart the app to update the list. The chat may remain in WhatsApp, but the name will be replaced by the phone number unless you delete the chat as well.
+The purpose of deleting a contact on WhatsApp is to remove a person from your contact list, which stops their name from appearing in WhatsApp. While past chats may remain, deleting a contact helps manage your contacts, reduce clutter, and maintain privacy by ensuring only desired people are listed.
 
 ### Prerequisites
 
