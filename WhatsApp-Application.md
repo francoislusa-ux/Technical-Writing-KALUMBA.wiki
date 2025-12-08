@@ -1,3 +1,7 @@
+
+<img width="528" height="546" alt="image" src="https://github.com/user-attachments/assets/d7fbf322-366b-4048-a3ab-ef2db017f1cc" />
+
+
 ### Summary
 
 WhatsApp is used for easy and instant communication. It allows you to send text messages, make voice and video calls, share photos, videos, documents, and locations, all over the internet. It also offers end-to-end encryption, ensuring private and secure conversations with friends, family, or colleagues worldwide.
