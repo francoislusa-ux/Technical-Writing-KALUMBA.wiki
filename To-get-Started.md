@@ -25,8 +25,6 @@ Linked devices provide a reliable, secure way to access WhatsApp from any of you
 
 https://faq.whatsapp.com/497209988909970/?helpref=uf_share
 
-[![Watch the video](https://www.youtube.com/watch?v=sghayXZ_RK0&t=63s)](https://www.youtube.com/watch?v=sghayXZ_RK0&t=63s)
-
 https://faq.whatsapp.com/497209988909970/?helpref=popular_topics&cms_platform=android
 
 https://www.youtube.com/watch?v=sghayXZ_RK0&t=63s
