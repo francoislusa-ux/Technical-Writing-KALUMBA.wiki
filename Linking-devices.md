@@ -38,7 +38,7 @@ Linking devices on WhatsApp allows you to access your account on multiple device
 
 **You can link up to five devices** at the same time while keeping your phone connected to the internet.
 
-### Result:
+### Result
  - Once scanned, your WhatsApp account will be accessible on the linked device.
  - The chats will then load onto the new device.
 
