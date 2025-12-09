@@ -1,9 +1,10 @@
-# Reference
 
-## WhatsApp Guide
+# WhatsApp Guide
+
 
 It is a set of instructions designed to help users understand how to use WhatsApp effectively. It provides explanations of features, settings, privacy controls, and practical steps for messaging, making calls, sharing media, and managing account.
 A WhatsApp Guide serves as a practical instruction manual to help users understand features and use the app effectively
+
 
 
 **What the Guide Includes**
