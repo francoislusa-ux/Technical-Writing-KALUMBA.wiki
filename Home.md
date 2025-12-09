@@ -10,7 +10,7 @@
 
 4. ##### [**Privacy settings and controls text**](#Privacy-settings-and-controls-text)
 
-5. ##### [**Privacy-on-WhatsApp**](#Privacy-on-WhatsApp)
+5. ##### [**Privacy on WhatsApp**](#Privacy-on-WhatsApp)
 
 6. ##### [**Use Chat Lock**](#[Use-Chat-Lock)
 
