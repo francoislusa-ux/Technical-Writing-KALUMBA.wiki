@@ -29,15 +29,15 @@ Overall, WhatsApp for Business is a versatile tool that allows businesses to eng
 
 ## Example
 
-# WhatsApp for Business Example: Online Clothing Store
+**WhatsApp for Business Example: Online Clothing Store**
 
 | Section | Example |
 |---------|----------------------|
 | **Business Profile** | Name: Trendy Threads<br>Address: 123 Fashion Street, New York<br>Website: [www.trendythreads.com](http://www.trendythreads.com)<br>Email: support@trendythreads.com<br>Operating Hours: Mon–Sat, 9:00 AM – 6:00 PM |
 | **Product Catalog** | Upload products like t-shirts, dresses, accessories<br>Include images, prices, and descriptions<br>Customers can browse items directly in WhatsApp |
-| **Messaging & Automation** | Automated greeting: “Hello! Welcome to Trendy Threads 👋. How can we help you today?”<br>Away message: “Thanks for reaching out! Our team will reply tomorrow during working hours.”<br>Quick replies for FAQs: “Shipping info,” “Return policy,” “Sizes available” |
+| **Messaging & Automation** | Automated greeting: “Hello! Welcome to Trendy Threads 👋. How can we help you today?”<br>Away message: “Thanks for reaching out! Our team will reply tomorrow during working hours.|
 | **Customer Interaction Example** | Customer: “Do you have the blue summer dress in size M?”<br>Business reply (quick reply): “Yes! The blue summer dress in size M is available. Would you like to place an order?”<br>Customer confirms → Payment instructions and delivery details sent |
-| **Labels & Organization** | Chats labeled as: **New Order**, **Pending Payment**, `Shipped`<br>Helps track customer status efficiently |
+| **Labels & Organization** | Chats labeled as: **New Order**, **Pending Payment**, **Shipped** <br>Helps track customer status efficiently |
 | **Analytics & Follow-up** | Track messages sent, delivered, and read<br>Follow up with customers who haven’t completed purchases<br>Send promotions or updates to interested clients |
 
 ## Reference
