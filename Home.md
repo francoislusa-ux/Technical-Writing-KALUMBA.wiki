@@ -4,9 +4,9 @@
 
 1. ##### [**Overview of WhatsApp**](#Overview-of-WhatsApp)
 
-2. ##### [**Start a Chat**](#Start-a-Chat])
+2. ##### [**Start Chat**](#Start-Chat])
 
-3. ##### [**Delete a Chat**](#Delete-a-Chat)
+3. ##### [**Delete Chat**](#Delete-Chat)
 
 4. ##### [**Privacy settings and controls text**](#Privacy-settings-and-controls-text)
 
