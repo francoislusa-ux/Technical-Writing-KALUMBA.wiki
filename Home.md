@@ -16,6 +16,7 @@
 
 7. ##### [**Linking devices**](#Linking-devices)
 
+
 8. ##### [**New Contact**](#New-Contact)
 
 9. ##### [**Edit Contact**](#Edit-Contact)
@@ -23,5 +24,8 @@
 10. ##### [**Delete Contact**](#Delete-Contact)
 
 11. ##### [**Block Contact**](#Block-contact)
+
+12. ##### [**WhatsApp Business**](#WhatsApp-Business)
+
 
     
