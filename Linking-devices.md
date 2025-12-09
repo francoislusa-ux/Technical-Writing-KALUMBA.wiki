@@ -9,13 +9,13 @@ Linking devices on WhatsApp allows you to access your account on multiple device
 
 | Requirement Category       | Details                                                                                  |
 |----------------------------|------------------------------------------------------------------------------------------|
-| **Primary Device**         | - Must have an active WhatsApp account (Android or iPhone)                               |
-|                            | - Must be connected to a stable internet connection (Wi-Fi or mobile data)              |
+| **Primary Device**         | - Must have an **active WhatsApp account** (Android or iPhone)                               |
+|                            | - Must be **connected to a stable internet** connection (Wi-Fi or mobile data)              |
 | **Linked Device**          | - Can be a computer, tablet, or another supported device                                 |
 |                            | - Supports WhatsApp Web (browser) or latest WhatsApp Desktop app                         |
-|                            | - Up to 5 devices can be linked simultaneously                                          |
-| **WhatsApp App Version**   | - Both primary and linked devices must have the latest WhatsApp version installed       |
-| **QR Code Scanning**       | - Linking requires scanning a QR code from the linked device using the primary phone    |
+|                            | - **Up to 5 devices** can be linked simultaneously                                          |
+| **WhatsApp App Version**   | - Both primary and linked devices must have the **latest WhatsApp version** installed       |
+| **QR Code Scanning**       | - Linking requires scanning a **QR code** from the linked device using the primary phone    |
 |                            | - Ensure the phone’s camera works and has permission for WhatsApp                        |
 | **Active Internet**        | - Both devices need an active internet connection during the initial linking process    |
 |                            | - Linked device can sometimes work offline, but primary device must reconnect periodically |
