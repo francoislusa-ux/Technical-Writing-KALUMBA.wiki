@@ -5,7 +5,7 @@
 
 Linking devices on WhatsApp allows you to access your account on multiple devices, such as a phone, computer, or tablet, simultaneously. This makes typing and multitasking easier with a larger screen and keyboard, enables seamless sharing of files, photos, and documents, and lets you stay connected even if your phone is temporarily offline. It enhances productivity by allowing smooth switching between devices while keeping all conversations in sync.
 
-### Prerequisites to Link Devices on WhatsApp
+### Prerequisites
 
 | Requirement Category       | Details                                                                                  |
 |----------------------------|------------------------------------------------------------------------------------------|
