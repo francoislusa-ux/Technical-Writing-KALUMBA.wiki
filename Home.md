@@ -18,10 +18,10 @@
 
 8. ##### [**New Contact**](#New-Contact)
 
-9. ##### [**Edit a Contact**](#Edit-a-Contact)
+9. ##### [**Edit Contact**](#Edit-Contact)
 
 10. ##### [**Delete Contact**](#Delete-Contact)
 
-11. ##### [**Block a contact**](#Block-a-contact)
+11. ##### [**Block Contact**](#Block-contact)
 
     
