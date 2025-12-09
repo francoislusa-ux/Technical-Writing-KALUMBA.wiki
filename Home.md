@@ -22,6 +22,6 @@
 
 10. ##### [**Delete Contact**](#Delete-Contact)
 
-11. ##### [**How to Add a New Contact**](#How-to-Add-a-New-Contact)
+11. ##### [**Block a contact**](#Block-a-contact)
 
     
