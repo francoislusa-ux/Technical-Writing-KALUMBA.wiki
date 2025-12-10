@@ -23,7 +23,7 @@
 
 10. ##### [**Delete Contact**](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Delete-Contact)
 
-11. ##### [**Block Contact**](#Block-contact)
+11. ##### [**Block Contact**](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Block-Contact)
 
 12. ##### [**WhatsApp Business**](#WhatsApp-Business)
 
