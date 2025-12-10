@@ -12,7 +12,7 @@
 
 5. ##### [**Privacy on WhatsApp**](#[Privacy-on-WhatsApp](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Privacy-on-WhatsApp))
 
-6. ##### [**Use Chat Lock**](#[Use-Chat-Lock)
+6. ##### [**Use Chat Lock**](#[[Use-Chat-Lock](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Use-Chat-Lock))
 
 7. ##### [**Linking devices**](#Linking-devices)
 
