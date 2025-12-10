@@ -14,7 +14,7 @@
 
 6. ##### [**Use Chat Lock**](#[[Use-Chat-Lock](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Use-Chat-Lock))
 
-7. ##### [**Linking devices**](#Linking-devices)
+7. ##### [**Linking devices**](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Linking-devices)
 
 
 8. ##### [**New Contact**](#New-Contact)
