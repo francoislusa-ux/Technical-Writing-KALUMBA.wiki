@@ -4,7 +4,7 @@
 
 1. ##### [**Overview of WhatsApp**](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Overview-of-WhatsApp)
 
-2. ##### [**Start Chat**](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Start-a-Chat/_edit)
+2. ##### [**Start Chat**](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Start-Chat)
 
 3. ##### [**Delete Chat**](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Delete-Chat)
 
