@@ -27,6 +27,7 @@ A WhatsApp Guide serves as a practical instruction manual to help users understa
 
 
 
+
 **For more information refer to links below**:
 
 - https://faq.whatsapp.com/ 
