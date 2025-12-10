@@ -2,7 +2,7 @@
 
 ## **Table of Contents**
 
-1. ##### [**Overview of WhatsApp**](#Overview-of-WhatsApp)
+1. ##### [**Overview of WhatsApp**](#https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Overview-of-WhatsAppOverview-of-WhatsApp)
 
 2. ##### [**Start Chat**](#Start-Chat])
 
