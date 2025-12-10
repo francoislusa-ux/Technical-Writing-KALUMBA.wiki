@@ -6,7 +6,7 @@
 
 2. ##### [**Start Chat**](#[Start-Chat](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Start-a-Chat/_edit)])
 
-3. ##### [**Delete Chat**](#Delete-Chat)
+3. ##### [**Delete Chat**](#[Delete-Chat](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Delete-Chat)[text](url))
 
 4. ##### [**Privacy settings and controls text**](#Privacy-settings-and-controls-text)
 
