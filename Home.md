@@ -25,7 +25,7 @@
 
 11. ##### [**Block Contact**](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Block-Contact)
 
-12. ##### [**WhatsApp Business**](#WhatsApp-Business)
+12. ##### [**WhatsApp Business**](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/WhatsApp-Business)
 
 13. #### [**Reference**](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Reference)
 
