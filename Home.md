@@ -19,7 +19,7 @@
 
 8. ##### [**New Contact**](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/New-Contact)
 
-9. ##### [**Edit Contact**](#Edit-Contact)
+9. ##### [**Edit Contact**](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Edit-Contact)
 
 10. ##### [**Delete Contact**](#Delete-Contact)
 
