@@ -10,7 +10,7 @@
 
 4. ##### [**Privacy settings and controls text**](#[Privacy-settings-and-controls-text](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Delete-Chat))
 
-5. ##### [**Privacy on WhatsApp**](#Privacy-on-WhatsApp)
+5. ##### [**Privacy on WhatsApp**](#[Privacy-on-WhatsApp](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Privacy-on-WhatsApp))
 
 6. ##### [**Use Chat Lock**](#[Use-Chat-Lock)
 
