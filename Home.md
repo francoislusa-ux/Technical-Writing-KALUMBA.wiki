@@ -17,7 +17,7 @@
 7. ##### [**Linking devices**](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/Linking-devices)
 
 
-8. ##### [**New Contact**](#New-Contact)
+8. ##### [**New Contact**](https://github.com/francoislusa-ux/Technical-Writing-KALUMBA/wiki/New-Contact)
 
 9. ##### [**Edit Contact**](#Edit-Contact)
 
